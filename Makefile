@@ -9,6 +9,6 @@ ods:
 pages:
 	bash pages/create.sh
 
-.PHONE: serve-pages
+.PHONY: serve-pages
 serve-pages: pages
 	bundle exec jekyll serve --source pages destination _site --baseurl "/Framework-Assessment"
